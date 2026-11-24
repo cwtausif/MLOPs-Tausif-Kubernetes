@@ -34,6 +34,8 @@ from werkzeug.exceptions import HTTPException
 
 from src.preprocess import FEATURE_COLUMNS, add_features
 
+import utils.transport
+import utils.session
 # ---------------------------------------------------------------------------
 # Config
 # ---------------------------------------------------------------------------
